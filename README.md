@@ -1,4 +1,5 @@
 # 🚀 Akhilesh Jha - Professional Portfolio
+[![Netlify Status](https://api.netlify.com/api/v1/badges/ad0bade6-5896-4cd4-984c-60423a4b8437/deploy-status)](https://app.netlify.com/projects/akhileshjha445/deploys)
 
 A stunning, production-grade portfolio website built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion. Features AI-powered chat assistant, glassmorphism UI, and enterprise-level architecture.
 
